@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Clipper-Bot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>🤖 The Clipper-Bot</h1>
+    <p>Turn long videos into viral short clips using AI</p>
+  <div id="badge">SYSTEM READY</div>
+    <div class="card">
+    <div id="analyticsPanel">
+      <h2>Analytics Dashboard</h2>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3 id="totalClips">0</h3>
+          <p>Total Clips</p>
+        </div>
+
+        <div class="stat-card">
+          <h3 id="avgScore">0</h3>
+          <p>Avg Hook Score</p>
+        </div>
+
+        <div class="stat-card">
+          <h3 id="successRate">0%</h3>
+          <p>Success Rate</p>
+        </div>
+      </div>
+    </div>
+      <input id="videoInput" type="file" accept="video/*" hidden>
+      <button id="uploadBtn">Upload Video</button>
+      <p id="fileName">No video selected</p>
+      <label for="contentType">Content Type</label>
+      <select id="contentType">
+        <option value="podcast">Podcast</option>
+        <option value="gaming">Gaming</option>
+        <option value="tutorial">Tutorial</option>
+        <option value="interview">Interview</option>
+      </select>
+
+      <button id="processBtn">Process Video</button>
+
+      <div class="progress-box">
+        <div id="progressBar"></div>
+      </div>
+
+      <p id="statusText">Waiting...</p>
+    <div id="resultSection" style="display:none;">
+    <div id="exportPanel">
+      <h2>Export Settings</h2>
+
+      <label>Resolution</label>
+      <select id="resolution">
+        <option>720p</option>
+        <option selected>1080p</option>
+        <option>4K</option>
+      </select>
+
+      <label>Format</label>
+      <select id="format">
+        <option>YouTube Shorts (9:16)</option>
+        <option>TikTok (9:16)</option>
+        <option>Instagram Reels (9:16)</option>
+         <option>Landscape (16:9)</option>
+      </select>
+</div>
+  <h2>Generated Clips</h2>
+
+  <div class="clip-card">
+  <div class="thumbnail">▶</div>
+  <h3>Clip #1 🔥</h3>
+    <p>Hook Score: 92/100</p>
+    <p>Duration: 00:00 - 00:18</p>
+    <div class="subtitle-preview">
+      “This changed everything...”
+    </div>
+    <button class="download-btn">Download Clip</button>
+  </div>
+
+  <div class="clip-card">
+  <div class="thumbnail">▶</div>
+  <h3>Clip #2 🔥</h3>
+    <p>Hook Score: 88/100</p>
+    <p>Duration: 01:12 - 01:35</p>
+    <div class="subtitle-preview">
+     “Nobody expected this move...”
+    </div>
+    <button class="download-btn">Download Clip</button>
+  </div>
+
+  <div class="clip-card">
+  <div class="thumbnail">▶</div>
+  <h3>Clip #3 🔥</h3>
+    <p>Hook Score: 84/100</p>
+    <p>Duration: 03:05 - 03:28</p>
+    <div class="subtitle-preview">
+      “Watch this until the end...”
+    </div>
+    <button class="download-btn">Download Clip</button>
+  </div>
+</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
